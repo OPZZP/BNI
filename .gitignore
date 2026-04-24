@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# 第三方依赖仓库（独立 git 仓库，不纳入本仓库管理）
+Singleitem/better-genshin-impact/
